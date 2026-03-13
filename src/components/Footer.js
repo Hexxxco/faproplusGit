@@ -22,9 +22,9 @@ export const Footer = () => {
             <div className="social-icon">
               {/*<a href="#"><img src={navIcon1} alt="Icon" /></a>
               <a href="#"><img src={navIcon2} alt="Icon" /></a>*/}
-              <a href="#" onClick={() => openInNewTab('https://www.instagram.com/sports_livesur/')}><img src={navIcon3} alt="Icon" /></a>
+              {/*<a href="#" onClick={() => openInNewTab('https://www.instagram.com/sports_livesur/')}><img src={navIcon3} alt="Icon" /></a>*/}
             </div>
-            <p> faproplus v20 2024.</p>
+            <p> faproplus v20 2026.</p>
           </Col>
         </Row>
       </Container>
