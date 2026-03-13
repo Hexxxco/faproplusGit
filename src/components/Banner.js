@@ -110,7 +110,7 @@ export const Banner = () => {
         </Row>
 
 
-        <Row className="aligh-items-center">
+        {/*<Row className="aligh-items-center">
           <Col xs={12} md={6} xl={7}>
           <br></br><br></br>
                 {<h6 style={{ color: '#BDBDBD', fontSize: '18px' }}>Si tiene problemas al descargar o instalar</h6>}
@@ -118,7 +118,7 @@ export const Banner = () => {
   
              
           </Col>
-        </Row>
+        </Row>*/}
       </Container>
     </section>
   )

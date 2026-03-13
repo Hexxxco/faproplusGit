@@ -57,8 +57,8 @@ export const NavBar = () => {
               <div className="social-icon">
                 {/*<a href="#"><img src={navIcon1} alt="" /></a>
                 <a href="#"><img src={navIcon2} alt="" /></a>*/}
-                <a href="#" onClick={() => openInNewTab('https://www.instagram.com/faproplusofficial?igsh=bGxmbm52aWIzZnBu')}><img src={navIcon3} alt="" /></a>
-                <a href="#" onClick={() => openInNewTab('https://t.me/+LMRZmj7XT5ZhYmJh')}><img src={telegram} alt="" /></a>
+                {/*<a href="#" onClick={() => openInNewTab('https://www.instagram.com/faproplusofficial?igsh=bGxmbm52aWIzZnBu')}><img src={navIcon3} alt="" /></a>
+                <a href="#" onClick={() => openInNewTab('https://t.me/+LMRZmj7XT5ZhYmJh')}><img src={telegram} alt="" /></a>*/}
               </div>
             </span>
           </Navbar.Collapse>
